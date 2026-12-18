@@ -1,6 +1,6 @@
 # Find two themes on one page
 
-**Children's publishing** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3308) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-two-themes-on-one-page)
+**Children's publishing** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3308)
 
 **Can one page connect two ideas?** A teacher needs an illustration that shows both the sea and the moon. Separate pages about each topic won't fit a single slide.
 
